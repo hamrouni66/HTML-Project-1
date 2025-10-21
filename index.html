@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <header>
+        <h1>Mon Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Maison</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#work">Travail</a></li>
+                <li><a href="#resume">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+ 
+    <!-- ===== SECTION À about ===== -->
+    <section id="about">
+        <h2>À propos</h2>
+        <p>Je suis un étudiant passionné par le développement web et la création de sites modernes.</p>
+        <img src="photo.jpg" alt="Photo de profil" width="200">
+    </section>
+
+    <!-- ===== SECTION work ===== -->
+    <section id="work">
+        <h2>Mes Travaux</h2>
+        <ul>
+            <li>Projet 1 : application gestion des inspections</li>
+            <li>Projet 2 : Application SPA</li>
+            <li>Projet 3 : application de gestion de projet</li>
+            <li>Projet 4 : application Nacher</li>
+            <li>Projet 5 : application Aouj</li>
+            <li>Projet 6 : application GESLITEL</li>
+        </ul>
+
+        <!-- Vidéo -->
+        <h3>Vidéo de présentation</h3>
+        <video src="https://youtu.be/MoLaynKMOoc" controls width="400"></video>
+
+        <!-- Audio -->
+        <h3>Audio de présentation</h3>
+        <audio src="assets/among-us-alarme.mp3" controls></audio>
+    </section
+
+    <!-- ===== SECTION resume ===== -->
+    <section id="resume">
+        <h2>Mon CV</h2>
+        <table border="1" cellpadding="5">
+            <tr>
+                <th>Année</th>
+                <th>Poste</th>
+                <th>Entreprise</th>
+            </tr>
+            <tr>
+                <td>2023</td>
+                <td>Développeur Web</td>
+                <td>TechCorp</td>
+            </tr>
+            <tr>
+                <td>2024</td>
+                <td>Designer Front-End</td>
+                <td>WebDesign Pro</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- ===== SECTION CONTACT ===== -->
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+        <!-- Formulaire HTML -->
+        <form>
+            <label for="nom">Nom :</label><br>
+            <input type="text" id="nom" name="nom" required><br><br>
+
+            <label for="email">Email :</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="message">Message :</label><br>
+            <textarea id="message" name="message" rows="4" cols="40" required></textarea><br><br>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <!-- ===== PIED DE PAGE ===== -->
+    <footer>
+        <p>&copy; 2025 DGTI</p>
+    </footer>
+
+</body>
+</html>
